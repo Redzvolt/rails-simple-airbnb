@@ -1,0 +1,8 @@
+<h1><%= @flat[:name] %></h1>
+<p>About : <%= @flat[:description] %></p>
+<p>Address : <%= @flat[:address] %></p>
+<div class="d-flex gap-4">
+  <p><%= @flat[:number_of_guests] %></p>
+  <p><%= @flat[:price_per_night] %></p>
+</div>
+<%= link_to "Return to flat list", flats_path, class: "text-decoration-none" %>
